@@ -2,7 +2,7 @@ import { defineConfig } from 'astro/config';
 
 // If you connect a custom domain, put it here, e.g. 'https://parallaxmagazine.org',
 // and add a public/CNAME file containing the same domain (without https://).
-const CUSTOM_DOMAIN = '';
+const CUSTOM_DOMAIN = 'https://parallaxstandrews.dev';
 
 // On GitHub, the owner and repository name are detected automatically.
 const [owner = 'localhost', repo = ''] = (process.env.GITHUB_REPOSITORY ?? '').split('/');

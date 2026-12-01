@@ -29,7 +29,7 @@ export const collections = {
   }),
   committee: defineCollection({
     loader: md('committee'),
-    schema: z.object({ name: z.string(), role: z.string(), portrait: z.string().nullish() }),
+    schema: z.object({ name: z.string(), role: z.string(), portrait: z.string().nullish(), linkedin: z.string().nullish() }),
   }),
   events: defineCollection({
     loader: md('events'),

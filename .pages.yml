@@ -53,6 +53,7 @@ content:
     fields:
       - { name: name, label: Name, type: string, required: true }
       - { name: role, label: Committee role, type: string, required: true }
+      - { name: linkedin, label: LinkedIn profile link (optional), type: string }
       - { name: portrait, label: Portrait, type: image }
       - { name: body, label: Biography, type: rich-text }
 

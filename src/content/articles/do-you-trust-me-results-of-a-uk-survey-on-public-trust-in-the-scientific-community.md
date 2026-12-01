@@ -1,11 +1,13 @@
 ---
-title: Do you trust me? Results of a UK survey on public trust in the scientific
+title: >-
+  Do you trust me? Results of a UK survey on public trust in the scientific
   community
-summary: A recent survey of 4,262 people across the UK reveal how much the
-  public trusts scientists and what the drivers of trust and distrust are.
+summary: >-
+  A recent survey of 4,262 people across the UK reveal how much the public
+  trusts scientists and what the drivers of trust and distrust are.
 author: Ellie Smith
 section: News
-topic: Science Policy
+topic: Science & Society
 date: 2026-11-18
 image: /images/1.avif
 featured: true

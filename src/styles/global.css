@@ -224,3 +224,4 @@ main.wrap { padding-block: 48px 64px; }
 :root[data-theme="dark"], :root[data-theme="dark"] * { cursor: var(--cursor-telescope) 2 7, auto !important; }
 :root[data-theme="dark"] :is(a, button, select, summary, label, [role="button"], .btn, .menu-toggle, .theme-toggle),
 :root[data-theme="dark"] :is(a, button) * { cursor: var(--cursor-telescope) 2 7, pointer !important; }
+.profile .outline > :last-child { margin-bottom: 0; }

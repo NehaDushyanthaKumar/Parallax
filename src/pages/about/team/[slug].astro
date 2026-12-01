@@ -18,8 +18,8 @@ const { Content } = await render(member);
     <div>
       <h1>{member.data.name}</h1>
       <p class="role">{member.data.role}</p>
-      {member.data.linkedin && <p class="linkedin"><a class="text-link" href={member.data.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn →</a></p>}
       <div class="outline" style="padding:20px"><Content /></div>
+      {member.data.linkedin && <p class="linkedin" style="margin-top:12px"><a href={member.data.linkedin.startsWith('http') ? member.data.linkedin : 'https://' + member.data.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" title="LinkedIn" style="display:inline-flex;color:inherit"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a></p>}
     </div>
   </div>
   <p style="margin-top:32px"><a class="text-link" href={url('/about/team/')}>Back to Meet the team →</a></p>

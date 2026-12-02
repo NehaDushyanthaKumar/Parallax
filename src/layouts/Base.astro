@@ -16,6 +16,17 @@ const nav = [
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{title ? `${title} | PARALLAX` : 'PARALLAX | University of St Andrews Science Magazine'}</title>
   <meta name="description" content={description} />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PARALLAX" />
+  <meta property="og:title" content={title ? `${title} | PARALLAX` : 'PARALLAX | University of St Andrews Science Magazine'} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={new URL(Astro.url.pathname, Astro.site)} />
+  <meta property="og:image" content={new URL(url('/images/social-preview.png'), Astro.site)} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PARALLAX microscope logo on a magenta background" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content={new URL(url('/images/social-preview.png'), Astro.site)} />
   <style is:inline set:html={`
     html, body, * { cursor: url("${url('/images/cursor.png')}") 16 16, auto !important; }
     a, button, select, summary, label, [role="button"], .btn, .menu-toggle, a *, button * { cursor: url("${url('/images/cursor.png')}") 16 16, pointer !important; }
